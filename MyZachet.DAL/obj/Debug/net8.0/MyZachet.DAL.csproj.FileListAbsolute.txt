@@ -1,0 +1,15 @@
+C:\Users\maalv\source\repos\MyZachet\MyZachet.DAL\obj\Debug\net8.0\MyZachet.DAL.csproj.AssemblyReference.cache
+C:\Users\maalv\source\repos\MyZachet\MyZachet.DAL\obj\Debug\net8.0\MyZachet.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maalv\source\repos\MyZachet\MyZachet.DAL\obj\Debug\net8.0\MyZachet.DAL.AssemblyInfoInputs.cache
+C:\Users\maalv\source\repos\MyZachet\MyZachet.DAL\obj\Debug\net8.0\MyZachet.DAL.AssemblyInfo.cs
+C:\Users\maalv\source\repos\MyZachet\MyZachet.DAL\obj\Debug\net8.0\MyZachet.DAL.csproj.CoreCompileInputs.cache
+C:\Users\maalv\source\repos\MyZachet\MyZachet.DAL\bin\Debug\net8.0\MyZachet.DAL.deps.json
+C:\Users\maalv\source\repos\MyZachet\MyZachet.DAL\bin\Debug\net8.0\MyZachet.DAL.dll
+C:\Users\maalv\source\repos\MyZachet\MyZachet.DAL\bin\Debug\net8.0\MyZachet.DAL.pdb
+C:\Users\maalv\source\repos\MyZachet\MyZachet.DAL\obj\Debug\net8.0\MyZachet.DAL.dll
+C:\Users\maalv\source\repos\MyZachet\MyZachet.DAL\obj\Debug\net8.0\refint\MyZachet.DAL.dll
+C:\Users\maalv\source\repos\MyZachet\MyZachet.DAL\obj\Debug\net8.0\MyZachet.DAL.pdb
+C:\Users\maalv\source\repos\MyZachet\MyZachet.DAL\obj\Debug\net8.0\ref\MyZachet.DAL.dll
+C:\Users\maalv\source\repos\MyZachet\MyZachet.DAL\bin\Debug\net8.0\MyZachet.Core.dll
+C:\Users\maalv\source\repos\MyZachet\MyZachet.DAL\bin\Debug\net8.0\MyZachet.Core.pdb
+C:\Users\maalv\source\repos\MyZachet\MyZachet.DAL\obj\Debug\net8.0\MyZachet.174EBF0C.Up2Date

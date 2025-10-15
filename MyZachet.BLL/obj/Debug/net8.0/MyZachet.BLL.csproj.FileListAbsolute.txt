@@ -1,0 +1,11 @@
+C:\Users\maalv\source\repos\MyZachet\MyZachet.BLL\bin\Debug\net8.0\MyZachet.BLL.deps.json
+C:\Users\maalv\source\repos\MyZachet\MyZachet.BLL\bin\Debug\net8.0\MyZachet.BLL.dll
+C:\Users\maalv\source\repos\MyZachet\MyZachet.BLL\bin\Debug\net8.0\MyZachet.BLL.pdb
+C:\Users\maalv\source\repos\MyZachet\MyZachet.BLL\obj\Debug\net8.0\MyZachet.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maalv\source\repos\MyZachet\MyZachet.BLL\obj\Debug\net8.0\MyZachet.BLL.AssemblyInfoInputs.cache
+C:\Users\maalv\source\repos\MyZachet\MyZachet.BLL\obj\Debug\net8.0\MyZachet.BLL.AssemblyInfo.cs
+C:\Users\maalv\source\repos\MyZachet\MyZachet.BLL\obj\Debug\net8.0\MyZachet.BLL.csproj.CoreCompileInputs.cache
+C:\Users\maalv\source\repos\MyZachet\MyZachet.BLL\obj\Debug\net8.0\MyZachet.BLL.dll
+C:\Users\maalv\source\repos\MyZachet\MyZachet.BLL\obj\Debug\net8.0\refint\MyZachet.BLL.dll
+C:\Users\maalv\source\repos\MyZachet\MyZachet.BLL\obj\Debug\net8.0\MyZachet.BLL.pdb
+C:\Users\maalv\source\repos\MyZachet\MyZachet.BLL\obj\Debug\net8.0\ref\MyZachet.BLL.dll

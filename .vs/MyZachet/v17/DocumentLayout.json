@@ -1,0 +1,277 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\maalv\\source\\repos\\MyZachet\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8A331527-44BD-4AA0-B1CC-E1E78D469C58}|MyZachet.DAL\\MyZachet.DAL.csproj|c:\\users\\maalv\\source\\repos\\myzachet\\myzachet.dal\\carrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A331527-44BD-4AA0-B1CC-E1E78D469C58}|MyZachet.DAL\\MyZachet.DAL.csproj|solutionrelative:myzachet.dal\\carrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A331527-44BD-4AA0-B1CC-E1E78D469C58}|MyZachet.DAL\\MyZachet.DAL.csproj|c:\\users\\maalv\\source\\repos\\myzachet\\myzachet.dal\\queries\\carmodelquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A331527-44BD-4AA0-B1CC-E1E78D469C58}|MyZachet.DAL\\MyZachet.DAL.csproj|solutionrelative:myzachet.dal\\queries\\carmodelquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A8D4632-3C2A-4AE4-B486-3E280C94AF6B}|MyZachet.Core\\MyZachet.Core.csproj|c:\\users\\maalv\\source\\repos\\myzachet\\myzachet.core\\dtos\\carmodeldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A8D4632-3C2A-4AE4-B486-3E280C94AF6B}|MyZachet.Core\\MyZachet.Core.csproj|solutionrelative:myzachet.core\\dtos\\carmodeldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A331527-44BD-4AA0-B1CC-E1E78D469C58}|MyZachet.DAL\\MyZachet.DAL.csproj|c:\\users\\maalv\\source\\repos\\myzachet\\myzachet.dal\\queries\\sizecatquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A331527-44BD-4AA0-B1CC-E1E78D469C58}|MyZachet.DAL\\MyZachet.DAL.csproj|solutionrelative:myzachet.dal\\queries\\sizecatquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A8D4632-3C2A-4AE4-B486-3E280C94AF6B}|MyZachet.Core\\MyZachet.Core.csproj|c:\\users\\maalv\\source\\repos\\myzachet\\myzachet.core\\dtos\\sizecatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A8D4632-3C2A-4AE4-B486-3E280C94AF6B}|MyZachet.Core\\MyZachet.Core.csproj|solutionrelative:myzachet.core\\dtos\\sizecatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A8D4632-3C2A-4AE4-B486-3E280C94AF6B}|MyZachet.Core\\MyZachet.Core.csproj|c:\\users\\maalv\\source\\repos\\myzachet\\myzachet.core\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A8D4632-3C2A-4AE4-B486-3E280C94AF6B}|MyZachet.Core\\MyZachet.Core.csproj|solutionrelative:myzachet.core\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A331527-44BD-4AA0-B1CC-E1E78D469C58}|MyZachet.DAL\\MyZachet.DAL.csproj|c:\\users\\maalv\\source\\repos\\myzachet\\myzachet.dal\\myzachet.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8A331527-44BD-4AA0-B1CC-E1E78D469C58}|MyZachet.DAL\\MyZachet.DAL.csproj|solutionrelative:myzachet.dal\\myzachet.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A8D4632-3C2A-4AE4-B486-3E280C94AF6B}|MyZachet.Core\\MyZachet.Core.csproj|c:\\users\\maalv\\source\\repos\\myzachet\\myzachet.core\\myzachet.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5A8D4632-3C2A-4AE4-B486-3E280C94AF6B}|MyZachet.Core\\MyZachet.Core.csproj|solutionrelative:myzachet.core\\myzachet.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A331527-44BD-4AA0-B1CC-E1E78D469C58}|MyZachet.DAL\\MyZachet.DAL.csproj|c:\\users\\maalv\\source\\repos\\myzachet\\myzachet.dal\\queries\\workshiftquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A331527-44BD-4AA0-B1CC-E1E78D469C58}|MyZachet.DAL\\MyZachet.DAL.csproj|solutionrelative:myzachet.dal\\queries\\workshiftquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A331527-44BD-4AA0-B1CC-E1E78D469C58}|MyZachet.DAL\\MyZachet.DAL.csproj|c:\\users\\maalv\\source\\repos\\myzachet\\myzachet.dal\\queries\\clientquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A331527-44BD-4AA0-B1CC-E1E78D469C58}|MyZachet.DAL\\MyZachet.DAL.csproj|solutionrelative:myzachet.dal\\queries\\clientquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A331527-44BD-4AA0-B1CC-E1E78D469C58}|MyZachet.DAL\\MyZachet.DAL.csproj|c:\\users\\maalv\\source\\repos\\myzachet\\myzachet.dal\\queries\\orderquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A331527-44BD-4AA0-B1CC-E1E78D469C58}|MyZachet.DAL\\MyZachet.DAL.csproj|solutionrelative:myzachet.dal\\queries\\orderquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A331527-44BD-4AA0-B1CC-E1E78D469C58}|MyZachet.DAL\\MyZachet.DAL.csproj|c:\\users\\maalv\\source\\repos\\myzachet\\myzachet.dal\\queries\\workerquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A331527-44BD-4AA0-B1CC-E1E78D469C58}|MyZachet.DAL\\MyZachet.DAL.csproj|solutionrelative:myzachet.dal\\queries\\workerquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A331527-44BD-4AA0-B1CC-E1E78D469C58}|MyZachet.DAL\\MyZachet.DAL.csproj|c:\\users\\maalv\\source\\repos\\myzachet\\myzachet.dal\\queries\\schedulequery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A331527-44BD-4AA0-B1CC-E1E78D469C58}|MyZachet.DAL\\MyZachet.DAL.csproj|solutionrelative:myzachet.dal\\queries\\schedulequery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A331527-44BD-4AA0-B1CC-E1E78D469C58}|MyZachet.DAL\\MyZachet.DAL.csproj|c:\\users\\maalv\\source\\repos\\myzachet\\myzachet.dal\\queries\\paymenttypequery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A331527-44BD-4AA0-B1CC-E1E78D469C58}|MyZachet.DAL\\MyZachet.DAL.csproj|solutionrelative:myzachet.dal\\queries\\paymenttypequery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A331527-44BD-4AA0-B1CC-E1E78D469C58}|MyZachet.DAL\\MyZachet.DAL.csproj|c:\\users\\maalv\\source\\repos\\myzachet\\myzachet.dal\\queries\\servicequery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A331527-44BD-4AA0-B1CC-E1E78D469C58}|MyZachet.DAL\\MyZachet.DAL.csproj|solutionrelative:myzachet.dal\\queries\\servicequery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6589D25C-D835-45F3-9C9D-508BFE5EC20E}|UIconsole\\MyZachet.UIconsole.csproj|c:\\users\\maalv\\source\\repos\\myzachet\\uiconsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6589D25C-D835-45F3-9C9D-508BFE5EC20E}|UIconsole\\MyZachet.UIconsole.csproj|solutionrelative:uiconsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CarRepository.cs",
+              "DocumentMoniker": "C:\\Users\\maalv\\source\\repos\\MyZachet\\MyZachet.DAL\\CarRepository.cs",
+              "RelativeDocumentMoniker": "MyZachet.DAL\\CarRepository.cs",
+              "ToolTip": "C:\\Users\\maalv\\source\\repos\\MyZachet\\MyZachet.DAL\\CarRepository.cs",
+              "RelativeToolTip": "MyZachet.DAL\\CarRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T03:21:16.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CarmodelDTO.cs",
+              "DocumentMoniker": "C:\\Users\\maalv\\source\\repos\\MyZachet\\MyZachet.Core\\DTOs\\CarmodelDTO.cs",
+              "RelativeDocumentMoniker": "MyZachet.Core\\DTOs\\CarmodelDTO.cs",
+              "ToolTip": "C:\\Users\\maalv\\source\\repos\\MyZachet\\MyZachet.Core\\DTOs\\CarmodelDTO.cs",
+              "RelativeToolTip": "MyZachet.Core\\DTOs\\CarmodelDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T02:22:54.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SizecatDTO.cs",
+              "DocumentMoniker": "C:\\Users\\maalv\\source\\repos\\MyZachet\\MyZachet.Core\\DTOs\\SizecatDTO.cs",
+              "RelativeDocumentMoniker": "MyZachet.Core\\DTOs\\SizecatDTO.cs",
+              "ToolTip": "C:\\Users\\maalv\\source\\repos\\MyZachet\\MyZachet.Core\\DTOs\\SizecatDTO.cs",
+              "RelativeToolTip": "MyZachet.Core\\DTOs\\SizecatDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T02:22:33.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MyZachet.Core.csproj",
+              "DocumentMoniker": "C:\\Users\\maalv\\source\\repos\\MyZachet\\MyZachet.Core\\MyZachet.Core.csproj",
+              "RelativeDocumentMoniker": "MyZachet.Core\\MyZachet.Core.csproj",
+              "ToolTip": "C:\\Users\\maalv\\source\\repos\\MyZachet\\MyZachet.Core\\MyZachet.Core.csproj",
+              "RelativeToolTip": "MyZachet.Core\\MyZachet.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-15T02:22:02.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrderQuery.cs",
+              "DocumentMoniker": "C:\\Users\\maalv\\source\\repos\\MyZachet\\MyZachet.DAL\\Queries\\OrderQuery.cs",
+              "RelativeDocumentMoniker": "MyZachet.DAL\\Queries\\OrderQuery.cs",
+              "ToolTip": "C:\\Users\\maalv\\source\\repos\\MyZachet\\MyZachet.DAL\\Queries\\OrderQuery.cs",
+              "RelativeToolTip": "MyZachet.DAL\\Queries\\OrderQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T02:09:55.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "WorkshiftQuery.cs",
+              "DocumentMoniker": "C:\\Users\\maalv\\source\\repos\\MyZachet\\MyZachet.DAL\\Queries\\WorkshiftQuery.cs",
+              "RelativeDocumentMoniker": "MyZachet.DAL\\Queries\\WorkshiftQuery.cs",
+              "ToolTip": "C:\\Users\\maalv\\source\\repos\\MyZachet\\MyZachet.DAL\\Queries\\WorkshiftQuery.cs",
+              "RelativeToolTip": "MyZachet.DAL\\Queries\\WorkshiftQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T02:09:43.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "WorkerQuery.cs",
+              "DocumentMoniker": "C:\\Users\\maalv\\source\\repos\\MyZachet\\MyZachet.DAL\\Queries\\WorkerQuery.cs",
+              "RelativeDocumentMoniker": "MyZachet.DAL\\Queries\\WorkerQuery.cs",
+              "ToolTip": "C:\\Users\\maalv\\source\\repos\\MyZachet\\MyZachet.DAL\\Queries\\WorkerQuery.cs",
+              "RelativeToolTip": "MyZachet.DAL\\Queries\\WorkerQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T02:09:22.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ScheduleQuery.cs",
+              "DocumentMoniker": "C:\\Users\\maalv\\source\\repos\\MyZachet\\MyZachet.DAL\\Queries\\ScheduleQuery.cs",
+              "RelativeDocumentMoniker": "MyZachet.DAL\\Queries\\ScheduleQuery.cs",
+              "ToolTip": "C:\\Users\\maalv\\source\\repos\\MyZachet\\MyZachet.DAL\\Queries\\ScheduleQuery.cs",
+              "RelativeToolTip": "MyZachet.DAL\\Queries\\ScheduleQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T02:08:59.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PaymenttypeQuery.cs",
+              "DocumentMoniker": "C:\\Users\\maalv\\source\\repos\\MyZachet\\MyZachet.DAL\\Queries\\PaymenttypeQuery.cs",
+              "RelativeDocumentMoniker": "MyZachet.DAL\\Queries\\PaymenttypeQuery.cs",
+              "ToolTip": "C:\\Users\\maalv\\source\\repos\\MyZachet\\MyZachet.DAL\\Queries\\PaymenttypeQuery.cs",
+              "RelativeToolTip": "MyZachet.DAL\\Queries\\PaymenttypeQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T02:08:26.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ServiceQuery.cs",
+              "DocumentMoniker": "C:\\Users\\maalv\\source\\repos\\MyZachet\\MyZachet.DAL\\Queries\\ServiceQuery.cs",
+              "RelativeDocumentMoniker": "MyZachet.DAL\\Queries\\ServiceQuery.cs",
+              "ToolTip": "C:\\Users\\maalv\\source\\repos\\MyZachet\\MyZachet.DAL\\Queries\\ServiceQuery.cs",
+              "RelativeToolTip": "MyZachet.DAL\\Queries\\ServiceQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T02:08:01.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SizecatQuery.cs",
+              "DocumentMoniker": "C:\\Users\\maalv\\source\\repos\\MyZachet\\MyZachet.DAL\\Queries\\SizecatQuery.cs",
+              "RelativeDocumentMoniker": "MyZachet.DAL\\Queries\\SizecatQuery.cs",
+              "ToolTip": "C:\\Users\\maalv\\source\\repos\\MyZachet\\MyZachet.DAL\\Queries\\SizecatQuery.cs",
+              "RelativeToolTip": "MyZachet.DAL\\Queries\\SizecatQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T02:07:44.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ClientQuery.cs",
+              "DocumentMoniker": "C:\\Users\\maalv\\source\\repos\\MyZachet\\MyZachet.DAL\\Queries\\ClientQuery.cs",
+              "RelativeDocumentMoniker": "MyZachet.DAL\\Queries\\ClientQuery.cs",
+              "ToolTip": "C:\\Users\\maalv\\source\\repos\\MyZachet\\MyZachet.DAL\\Queries\\ClientQuery.cs",
+              "RelativeToolTip": "MyZachet.DAL\\Queries\\ClientQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T02:07:21.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CarmodelQuery.cs",
+              "DocumentMoniker": "C:\\Users\\maalv\\source\\repos\\MyZachet\\MyZachet.DAL\\Queries\\CarmodelQuery.cs",
+              "RelativeDocumentMoniker": "MyZachet.DAL\\Queries\\CarmodelQuery.cs",
+              "ToolTip": "C:\\Users\\maalv\\source\\repos\\MyZachet\\MyZachet.DAL\\Queries\\CarmodelQuery.cs",
+              "RelativeToolTip": "MyZachet.DAL\\Queries\\CarmodelQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T02:06:11.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MyZachet.DAL.csproj",
+              "DocumentMoniker": "C:\\Users\\maalv\\source\\repos\\MyZachet\\MyZachet.DAL\\MyZachet.DAL.csproj",
+              "RelativeDocumentMoniker": "MyZachet.DAL\\MyZachet.DAL.csproj",
+              "ToolTip": "C:\\Users\\maalv\\source\\repos\\MyZachet\\MyZachet.DAL\\MyZachet.DAL.csproj",
+              "RelativeToolTip": "MyZachet.DAL\\MyZachet.DAL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-15T02:04:46.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Settings.cs",
+              "DocumentMoniker": "C:\\Users\\maalv\\source\\repos\\MyZachet\\MyZachet.Core\\Settings.cs",
+              "RelativeDocumentMoniker": "MyZachet.Core\\Settings.cs",
+              "ToolTip": "C:\\Users\\maalv\\source\\repos\\MyZachet\\MyZachet.Core\\Settings.cs",
+              "RelativeToolTip": "MyZachet.Core\\Settings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAB0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T02:01:57.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\maalv\\source\\repos\\MyZachet\\UIconsole\\Program.cs",
+              "RelativeDocumentMoniker": "UIconsole\\Program.cs",
+              "ToolTip": "C:\\Users\\maalv\\source\\repos\\MyZachet\\UIconsole\\Program.cs",
+              "RelativeToolTip": "UIconsole\\Program.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwBgAAACSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T01:58:37.034Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
